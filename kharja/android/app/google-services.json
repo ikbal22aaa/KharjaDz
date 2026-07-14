@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "799116258006",
+    "project_id": "kharja-f3623",
+    "storage_bucket": "kharja-f3623.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799116258006:android:46c4174706db3b7d563777",
+        "android_client_info": {
+          "package_name": "com.kharja.kharja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcDeupZXmDjCtghPZo76bb-zlQzE5_Xcw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
